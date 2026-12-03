@@ -1,0 +1,81 @@
+{
+  "name": "LibreTV 成人源（仅成人）",
+  "version": 2,
+  "snapshotDate": "2026-12-03",
+  "preparedDate": "2026-12-03",
+  "sources": [
+    {
+      "name": "森林",
+      "url": "https://slapibf.com/api.php/provide/vod",
+      "isAdult": true
+    },
+    {
+      "name": "杏吧",
+      "url": "https://json.xingba222.com/api.php/provide/vod",
+      "isAdult": true
+    },
+    {
+      "name": "辣椒",
+      "url": "https://apilj.com/api.php/provide/vod",
+      "isAdult": true
+    },
+    {
+      "name": "鲨鱼",
+      "url": "https://shayuapi.com/api.php/provide/vod",
+      "isAdult": true
+    },
+    {
+      "name": "奶香香资源站",
+      "url": "https://naixxzy.com/api.php/provide/vod",
+      "isAdult": true,
+      "detail": "https://naixxzy.com"
+    },
+    {
+      "name": "JKUN资源站",
+      "url": "https://jkunzyapi.com/api.php/provide/vod",
+      "isAdult": true,
+      "detail": "https://jkunzyapi.com"
+    },
+    {
+      "name": "黄色仓库资源",
+      "url": "https://hsckzy888.com/api.php/provide/vod",
+      "isAdult": true,
+      "detail": "https://hsckzy888.com"
+    },
+    {
+      "name": "老色X资源站",
+      "url": "https://apilsbzy1.com/api.php/provide/vod",
+      "isAdult": true,
+      "detail": "https://apilsbzy1.com"
+    },
+    {
+      "name": "玉兔资源站",
+      "url": "https://apiyutu.com/api.php/provide/vod",
+      "isAdult": true,
+      "detail": "https://apiyutu.com"
+    },
+    {
+      "name": "麻豆资源站",
+      "url": "https://91md.me/api.php/provide/vod",
+      "isAdult": true,
+      "detail": "https://91md.me"
+    },
+    {
+      "name": "番号资源站",
+      "url": "http://fhapi9.com/api.php/provide/vod",
+      "isAdult": true,
+      "detail": "http://fhapi9.com"
+    },
+    {
+      "name": "色猫资源站",
+      "url": "https://caiji.semaozy.net/inc/api.php",
+      "isAdult": true
+    },
+    {
+      "name": "X色A-V资源站",
+      "url": "https://www.pgxdy.com/api/json.php",
+      "isAdult": true
+    }
+  ],
+  "liveSources": []
+}

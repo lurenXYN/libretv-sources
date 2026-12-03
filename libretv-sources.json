@@ -1,13 +1,8 @@
 {
-  "name": "LibreTV 合并源（无成人）",
+  "name": "LibreTV 全量源（无成人）",
   "version": 2,
   "snapshotDate": "2026-12-03",
   "preparedDate": "2026-12-03",
-  "mergedFrom": [
-    "haojun19980728-prog/libretv-source-list",
-    "ljfbin2/tv-sources",
-    "rss1126/libretv-sources"
-  ],
   "sources": [
     {
       "name": "🎬-爱奇艺-",
